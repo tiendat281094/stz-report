@@ -1,0 +1,1312 @@
+{
+  "meta": {
+    "thang": 11,
+    "nam": 2026,
+    "so_ngay": 30,
+    "ngay_cuoi": 30
+  },
+  "du_lieu": {
+    "ca2": {
+      "chi_so": {
+        "tong_doanh_thu": 1749053536,
+        "tong_hoa_don": 2346,
+        "tb_hoa_don": 745547,
+        "tb_doanh_thu_ngay": 58301784,
+        "tb_hoa_don_ngay": 78.2,
+        "so_ngay": 30
+      },
+      "theo_ngay": [
+        {
+          "ngay": "1/11",
+          "dt": 60683575
+        },
+        {
+          "ngay": "2/11",
+          "dt": 44197400
+        },
+        {
+          "ngay": "3/11",
+          "dt": 47012850
+        },
+        {
+          "ngay": "4/11",
+          "dt": 50433250
+        },
+        {
+          "ngay": "5/11",
+          "dt": 74426620
+        },
+        {
+          "ngay": "6/11",
+          "dt": 49425753
+        },
+        {
+          "ngay": "7/11",
+          "dt": 57196280
+        },
+        {
+          "ngay": "8/11",
+          "dt": 76812881
+        },
+        {
+          "ngay": "9/11",
+          "dt": 39744290
+        },
+        {
+          "ngay": "10/11",
+          "dt": 52112276
+        },
+        {
+          "ngay": "11/11",
+          "dt": 44312290
+        },
+        {
+          "ngay": "12/11",
+          "dt": 54794410
+        },
+        {
+          "ngay": "13/11",
+          "dt": 58406900
+        },
+        {
+          "ngay": "14/11",
+          "dt": 87780410
+        },
+        {
+          "ngay": "15/11",
+          "dt": 65781870
+        },
+        {
+          "ngay": "16/11",
+          "dt": 35431308
+        },
+        {
+          "ngay": "17/11",
+          "dt": 43623485
+        },
+        {
+          "ngay": "18/11",
+          "dt": 62629946
+        },
+        {
+          "ngay": "19/11",
+          "dt": 61393540
+        },
+        {
+          "ngay": "20/11",
+          "dt": 76612980
+        },
+        {
+          "ngay": "21/11",
+          "dt": 82618105
+        },
+        {
+          "ngay": "22/11",
+          "dt": 64628260
+        },
+        {
+          "ngay": "23/11",
+          "dt": 46602885
+        },
+        {
+          "ngay": "24/11",
+          "dt": 88115650
+        },
+        {
+          "ngay": "25/11",
+          "dt": 46566485
+        },
+        {
+          "ngay": "26/11",
+          "dt": 53458460
+        },
+        {
+          "ngay": "27/11",
+          "dt": 65712340
+        },
+        {
+          "ngay": "28/11",
+          "dt": 52598400
+        },
+        {
+          "ngay": "29/11",
+          "dt": 53844810
+        },
+        {
+          "ngay": "30/11",
+          "dt": 52095827
+        }
+      ],
+      "theo_gio": [
+        {
+          "gio": 10,
+          "hd": 1,
+          "dt": 584500,
+          "tb": 584500
+        },
+        {
+          "gio": 11,
+          "hd": 39,
+          "dt": 26611480,
+          "tb": 682346
+        },
+        {
+          "gio": 12,
+          "hd": 276,
+          "dt": 256817265,
+          "tb": 930497
+        },
+        {
+          "gio": 13,
+          "hd": 321,
+          "dt": 288829534,
+          "tb": 899780
+        },
+        {
+          "gio": 14,
+          "hd": 143,
+          "dt": 109467195,
+          "tb": 765505
+        },
+        {
+          "gio": 15,
+          "hd": 76,
+          "dt": 56310415,
+          "tb": 740927
+        },
+        {
+          "gio": 16,
+          "hd": 79,
+          "dt": 41800480,
+          "tb": 529120
+        },
+        {
+          "gio": 17,
+          "hd": 91,
+          "dt": 52425865,
+          "tb": 576108
+        },
+        {
+          "gio": 18,
+          "hd": 167,
+          "dt": 101406156,
+          "tb": 607222
+        },
+        {
+          "gio": 19,
+          "hd": 383,
+          "dt": 266219382,
+          "tb": 695090
+        },
+        {
+          "gio": 20,
+          "hd": 414,
+          "dt": 317870494,
+          "tb": 767803
+        },
+        {
+          "gio": 21,
+          "hd": 337,
+          "dt": 215191270,
+          "tb": 638550
+        },
+        {
+          "gio": 22,
+          "hd": 19,
+          "dt": 15519500,
+          "tb": 816816
+        }
+      ],
+      "thu_trong_tuan": [
+        {
+          "thu": "T2",
+          "dt": 218071710,
+          "hd": 317,
+          "tb": 687923
+        },
+        {
+          "thu": "T3",
+          "dt": 230864261,
+          "hd": 307,
+          "tb": 752001
+        },
+        {
+          "thu": "T4",
+          "dt": 203941971,
+          "hd": 259,
+          "tb": 787421
+        },
+        {
+          "thu": "T5",
+          "dt": 244073030,
+          "hd": 309,
+          "tb": 789880
+        },
+        {
+          "thu": "T6",
+          "dt": 250157973,
+          "hd": 324,
+          "tb": 772093
+        },
+        {
+          "thu": "T7",
+          "dt": 280193195,
+          "hd": 371,
+          "tb": 755238
+        },
+        {
+          "thu": "CN",
+          "dt": 321751396,
+          "hd": 459,
+          "tb": 700983
+        }
+      ],
+      "ngay_thuong_cuoi_tuan": [
+        {
+          "loai": "Ngày thường",
+          "dt": 1147108945,
+          "hd": 1516,
+          "tb": 756668
+        },
+        {
+          "loai": "Cuối tuần",
+          "dt": 601944591,
+          "hd": 830,
+          "tb": 725234
+        }
+      ],
+      "buoi": [
+        {
+          "buoi": "Buổi trưa (10–15h)",
+          "dt": 682309974,
+          "hd": 780,
+          "tb": 874756
+        },
+        {
+          "buoi": "Buổi tối (17–22h)",
+          "dt": 968632667,
+          "hd": 1411,
+          "tb": 686486
+        }
+      ],
+      "buoi_ngay": [
+        {
+          "nhan": "Trưa ngày thường",
+          "dt": 505315334,
+          "hd": 546,
+          "tb": 925485
+        },
+        {
+          "nhan": "Trưa cuối tuần",
+          "dt": 176994640,
+          "hd": 234,
+          "tb": 756387
+        },
+        {
+          "nhan": "Tối ngày thường",
+          "dt": 589723631,
+          "hd": 876,
+          "tb": 673200
+        },
+        {
+          "nhan": "Tối cuối tuần",
+          "dt": 378909036,
+          "hd": 535,
+          "tb": 708241
+        }
+      ],
+      "kenh": [
+        {
+          "kenh": "Tại quán",
+          "dt": 1659000136,
+          "hd": 2086,
+          "tb": 795302
+        },
+        {
+          "kenh": "Grab",
+          "dt": 59465700,
+          "hd": 181,
+          "tb": 328540
+        },
+        {
+          "kenh": "Shopee",
+          "dt": 30587700,
+          "hd": 79,
+          "tb": 387186
+        },
+        {
+          "kenh": "UOB",
+          "dt": 0,
+          "hd": 0,
+          "tb": 0
+        }
+      ],
+      "gia_tri_hoa_don": [
+        {
+          "nhom": "<100k",
+          "sl": 24
+        },
+        {
+          "nhom": "100–200k",
+          "sl": 140
+        },
+        {
+          "nhom": "200–300k",
+          "sl": 188
+        },
+        {
+          "nhom": "300–500k",
+          "sl": 403
+        },
+        {
+          "nhom": "500k–1M",
+          "sl": 1161
+        },
+        {
+          "nhom": ">1M",
+          "sl": 430
+        }
+      ]
+    },
+    "mk": {
+      "chi_so": {
+        "tong_doanh_thu": 919347040,
+        "tong_hoa_don": 1172,
+        "tb_hoa_don": 784425,
+        "tb_doanh_thu_ngay": 30644901,
+        "tb_hoa_don_ngay": 39.1,
+        "so_ngay": 30
+      },
+      "theo_ngay": [
+        {
+          "ngay": "1/11",
+          "dt": 30502975
+        },
+        {
+          "ngay": "2/11",
+          "dt": 25828540
+        },
+        {
+          "ngay": "3/11",
+          "dt": 24670490
+        },
+        {
+          "ngay": "4/11",
+          "dt": 29060560
+        },
+        {
+          "ngay": "5/11",
+          "dt": 41950170
+        },
+        {
+          "ngay": "6/11",
+          "dt": 27020250
+        },
+        {
+          "ngay": "7/11",
+          "dt": 32927820
+        },
+        {
+          "ngay": "8/11",
+          "dt": 34725745
+        },
+        {
+          "ngay": "9/11",
+          "dt": 20529990
+        },
+        {
+          "ngay": "10/11",
+          "dt": 26142200
+        },
+        {
+          "ngay": "11/11",
+          "dt": 23061790
+        },
+        {
+          "ngay": "12/11",
+          "dt": 32564950
+        },
+        {
+          "ngay": "13/11",
+          "dt": 30313160
+        },
+        {
+          "ngay": "14/11",
+          "dt": 40812340
+        },
+        {
+          "ngay": "15/11",
+          "dt": 30130600
+        },
+        {
+          "ngay": "16/11",
+          "dt": 15571060
+        },
+        {
+          "ngay": "17/11",
+          "dt": 22772840
+        },
+        {
+          "ngay": "18/11",
+          "dt": 38753760
+        },
+        {
+          "ngay": "19/11",
+          "dt": 38468400
+        },
+        {
+          "ngay": "20/11",
+          "dt": 41982625
+        },
+        {
+          "ngay": "21/11",
+          "dt": 40069600
+        },
+        {
+          "ngay": "22/11",
+          "dt": 25198870
+        },
+        {
+          "ngay": "23/11",
+          "dt": 27405100
+        },
+        {
+          "ngay": "24/11",
+          "dt": 42952380
+        },
+        {
+          "ngay": "25/11",
+          "dt": 31330605
+        },
+        {
+          "ngay": "26/11",
+          "dt": 26707300
+        },
+        {
+          "ngay": "27/11",
+          "dt": 35216900
+        },
+        {
+          "ngay": "28/11",
+          "dt": 25126020
+        },
+        {
+          "ngay": "29/11",
+          "dt": 27288340
+        },
+        {
+          "ngay": "30/11",
+          "dt": 30261660
+        }
+      ],
+      "theo_gio": [
+        {
+          "gio": 10,
+          "hd": 1,
+          "dt": 584500,
+          "tb": 584500
+        },
+        {
+          "gio": 11,
+          "hd": 15,
+          "dt": 8983760,
+          "tb": 598917
+        },
+        {
+          "gio": 12,
+          "hd": 170,
+          "dt": 181528660,
+          "tb": 1067816
+        },
+        {
+          "gio": 13,
+          "hd": 181,
+          "dt": 172153500,
+          "tb": 951124
+        },
+        {
+          "gio": 14,
+          "hd": 65,
+          "dt": 58645135,
+          "tb": 902233
+        },
+        {
+          "gio": 15,
+          "hd": 28,
+          "dt": 17834300,
+          "tb": 636939
+        },
+        {
+          "gio": 16,
+          "hd": 29,
+          "dt": 15702470,
+          "tb": 541464
+        },
+        {
+          "gio": 17,
+          "hd": 36,
+          "dt": 20450300,
+          "tb": 568064
+        },
+        {
+          "gio": 18,
+          "hd": 75,
+          "dt": 44861255,
+          "tb": 598150
+        },
+        {
+          "gio": 19,
+          "hd": 170,
+          "dt": 120312040,
+          "tb": 707718
+        },
+        {
+          "gio": 20,
+          "hd": 205,
+          "dt": 155164455,
+          "tb": 756900
+        },
+        {
+          "gio": 21,
+          "hd": 186,
+          "dt": 114031965,
+          "tb": 613075
+        },
+        {
+          "gio": 22,
+          "hd": 11,
+          "dt": 9094700,
+          "tb": 826791
+        }
+      ],
+      "thu_trong_tuan": [
+        {
+          "thu": "T2",
+          "dt": 119596350,
+          "hd": 168,
+          "tb": 711883
+        },
+        {
+          "thu": "T3",
+          "dt": 116537910,
+          "hd": 150,
+          "tb": 776919
+        },
+        {
+          "thu": "T4",
+          "dt": 122206715,
+          "hd": 144,
+          "tb": 848658
+        },
+        {
+          "thu": "T5",
+          "dt": 139690820,
+          "hd": 164,
+          "tb": 851773
+        },
+        {
+          "thu": "T6",
+          "dt": 134532935,
+          "hd": 161,
+          "tb": 835608
+        },
+        {
+          "thu": "T7",
+          "dt": 138935780,
+          "hd": 169,
+          "tb": 822105
+        },
+        {
+          "thu": "CN",
+          "dt": 147846530,
+          "hd": 216,
+          "tb": 684475
+        }
+      ],
+      "ngay_thuong_cuoi_tuan": [
+        {
+          "loai": "Ngày thường",
+          "dt": 632564730,
+          "hd": 787,
+          "tb": 803767
+        },
+        {
+          "loai": "Cuối tuần",
+          "dt": 286782310,
+          "hd": 385,
+          "tb": 744889
+        }
+      ],
+      "buoi": [
+        {
+          "buoi": "Buổi trưa (10–15h)",
+          "dt": 421895555,
+          "hd": 432,
+          "tb": 976610
+        },
+        {
+          "buoi": "Buổi tối (17–22h)",
+          "dt": 463914715,
+          "hd": 683,
+          "tb": 679230
+        }
+      ],
+      "buoi_ngay": [
+        {
+          "nhan": "Trưa ngày thường",
+          "dt": 336742020,
+          "hd": 337,
+          "tb": 999234
+        },
+        {
+          "nhan": "Trưa cuối tuần",
+          "dt": 85153535,
+          "hd": 95,
+          "tb": 896353
+        },
+        {
+          "nhan": "Tối ngày thường",
+          "dt": 278812040,
+          "hd": 417,
+          "tb": 668614
+        },
+        {
+          "nhan": "Tối cuối tuần",
+          "dt": 185102675,
+          "hd": 266,
+          "tb": 695874
+        }
+      ],
+      "kenh": [
+        {
+          "kenh": "Tại quán",
+          "dt": 860302840,
+          "hd": 1005,
+          "tb": 856023
+        },
+        {
+          "kenh": "Grab",
+          "dt": 34041900,
+          "hd": 106,
+          "tb": 321150
+        },
+        {
+          "kenh": "Shopee",
+          "dt": 25002300,
+          "hd": 61,
+          "tb": 409874
+        },
+        {
+          "kenh": "UOB",
+          "dt": 0,
+          "hd": 0,
+          "tb": 0
+        }
+      ],
+      "gia_tri_hoa_don": [
+        {
+          "nhom": "<100k",
+          "sl": 12
+        },
+        {
+          "nhom": "100–200k",
+          "sl": 81
+        },
+        {
+          "nhom": "200–300k",
+          "sl": 80
+        },
+        {
+          "nhom": "300–500k",
+          "sl": 181
+        },
+        {
+          "nhom": "500k–1M",
+          "sl": 570
+        },
+        {
+          "nhom": ">1M",
+          "sl": 248
+        }
+      ],
+      "nhan": "70 Nguyễn Thị Minh Khai"
+    },
+    "pa": {
+      "chi_so": {
+        "tong_doanh_thu": 829706496,
+        "tong_hoa_don": 1174,
+        "tb_hoa_don": 706734,
+        "tb_doanh_thu_ngay": 27656883,
+        "tb_hoa_don_ngay": 39.1,
+        "so_ngay": 30
+      },
+      "theo_ngay": [
+        {
+          "ngay": "1/11",
+          "dt": 30180600
+        },
+        {
+          "ngay": "2/11",
+          "dt": 18368860
+        },
+        {
+          "ngay": "3/11",
+          "dt": 22342360
+        },
+        {
+          "ngay": "4/11",
+          "dt": 21372690
+        },
+        {
+          "ngay": "5/11",
+          "dt": 32476450
+        },
+        {
+          "ngay": "6/11",
+          "dt": 22405503
+        },
+        {
+          "ngay": "7/11",
+          "dt": 24268460
+        },
+        {
+          "ngay": "8/11",
+          "dt": 42087136
+        },
+        {
+          "ngay": "9/11",
+          "dt": 19214300
+        },
+        {
+          "ngay": "10/11",
+          "dt": 25970076
+        },
+        {
+          "ngay": "11/11",
+          "dt": 21250500
+        },
+        {
+          "ngay": "12/11",
+          "dt": 22229460
+        },
+        {
+          "ngay": "13/11",
+          "dt": 28093740
+        },
+        {
+          "ngay": "14/11",
+          "dt": 46968070
+        },
+        {
+          "ngay": "15/11",
+          "dt": 35651270
+        },
+        {
+          "ngay": "16/11",
+          "dt": 19860248
+        },
+        {
+          "ngay": "17/11",
+          "dt": 20850645
+        },
+        {
+          "ngay": "18/11",
+          "dt": 23876186
+        },
+        {
+          "ngay": "19/11",
+          "dt": 22925140
+        },
+        {
+          "ngay": "20/11",
+          "dt": 34630355
+        },
+        {
+          "ngay": "21/11",
+          "dt": 42548505
+        },
+        {
+          "ngay": "22/11",
+          "dt": 39429390
+        },
+        {
+          "ngay": "23/11",
+          "dt": 19197785
+        },
+        {
+          "ngay": "24/11",
+          "dt": 45163270
+        },
+        {
+          "ngay": "25/11",
+          "dt": 15235880
+        },
+        {
+          "ngay": "26/11",
+          "dt": 26751160
+        },
+        {
+          "ngay": "27/11",
+          "dt": 30495440
+        },
+        {
+          "ngay": "28/11",
+          "dt": 27472380
+        },
+        {
+          "ngay": "29/11",
+          "dt": 26556470
+        },
+        {
+          "ngay": "30/11",
+          "dt": 21834167
+        }
+      ],
+      "theo_gio": [
+        {
+          "gio": 11,
+          "hd": 24,
+          "dt": 17627720,
+          "tb": 734488
+        },
+        {
+          "gio": 12,
+          "hd": 106,
+          "dt": 75288605,
+          "tb": 710270
+        },
+        {
+          "gio": 13,
+          "hd": 140,
+          "dt": 116676034,
+          "tb": 833400
+        },
+        {
+          "gio": 14,
+          "hd": 78,
+          "dt": 50822060,
+          "tb": 651565
+        },
+        {
+          "gio": 15,
+          "hd": 48,
+          "dt": 38476115,
+          "tb": 801586
+        },
+        {
+          "gio": 16,
+          "hd": 50,
+          "dt": 26098010,
+          "tb": 521960
+        },
+        {
+          "gio": 17,
+          "hd": 55,
+          "dt": 31975565,
+          "tb": 581374
+        },
+        {
+          "gio": 18,
+          "hd": 92,
+          "dt": 56544901,
+          "tb": 614618
+        },
+        {
+          "gio": 19,
+          "hd": 213,
+          "dt": 145907342,
+          "tb": 685011
+        },
+        {
+          "gio": 20,
+          "hd": 209,
+          "dt": 162706039,
+          "tb": 778498
+        },
+        {
+          "gio": 21,
+          "hd": 151,
+          "dt": 101159305,
+          "tb": 669929
+        },
+        {
+          "gio": 22,
+          "hd": 8,
+          "dt": 6424800,
+          "tb": 803100
+        }
+      ],
+      "thu_trong_tuan": [
+        {
+          "thu": "T2",
+          "dt": 98475360,
+          "hd": 149,
+          "tb": 660908
+        },
+        {
+          "thu": "T3",
+          "dt": 114326351,
+          "hd": 157,
+          "tb": 728193
+        },
+        {
+          "thu": "T4",
+          "dt": 81735256,
+          "hd": 115,
+          "tb": 710741
+        },
+        {
+          "thu": "T5",
+          "dt": 104382210,
+          "hd": 145,
+          "tb": 719877
+        },
+        {
+          "thu": "T6",
+          "dt": 115625038,
+          "hd": 163,
+          "tb": 709356
+        },
+        {
+          "thu": "T7",
+          "dt": 141257415,
+          "hd": 202,
+          "tb": 699294
+        },
+        {
+          "thu": "CN",
+          "dt": 173904866,
+          "hd": 243,
+          "tb": 715658
+        }
+      ],
+      "ngay_thuong_cuoi_tuan": [
+        {
+          "loai": "Ngày thường",
+          "dt": 514544215,
+          "hd": 729,
+          "tb": 705821
+        },
+        {
+          "loai": "Cuối tuần",
+          "dt": 315162281,
+          "hd": 445,
+          "tb": 708229
+        }
+      ],
+      "buoi": [
+        {
+          "buoi": "Buổi trưa (10–15h)",
+          "dt": 260414419,
+          "hd": 348,
+          "tb": 748317
+        },
+        {
+          "buoi": "Buổi tối (17–22h)",
+          "dt": 504717952,
+          "hd": 728,
+          "tb": 693293
+        }
+      ],
+      "buoi_ngay": [
+        {
+          "nhan": "Trưa ngày thường",
+          "dt": 168573314,
+          "hd": 209,
+          "tb": 806570
+        },
+        {
+          "nhan": "Trưa cuối tuần",
+          "dt": 91841105,
+          "hd": 139,
+          "tb": 660727
+        },
+        {
+          "nhan": "Tối ngày thường",
+          "dt": 310911591,
+          "hd": 459,
+          "tb": 677367
+        },
+        {
+          "nhan": "Tối cuối tuần",
+          "dt": 193806361,
+          "hd": 269,
+          "tb": 720469
+        }
+      ],
+      "kenh": [
+        {
+          "kenh": "Tại quán",
+          "dt": 798697296,
+          "hd": 1081,
+          "tb": 738850
+        },
+        {
+          "kenh": "Grab",
+          "dt": 25423800,
+          "hd": 75,
+          "tb": 338984
+        },
+        {
+          "kenh": "Shopee",
+          "dt": 5585400,
+          "hd": 18,
+          "tb": 310300
+        },
+        {
+          "kenh": "UOB",
+          "dt": 0,
+          "hd": 0,
+          "tb": 0
+        }
+      ],
+      "gia_tri_hoa_don": [
+        {
+          "nhom": "<100k",
+          "sl": 12
+        },
+        {
+          "nhom": "100–200k",
+          "sl": 59
+        },
+        {
+          "nhom": "200–300k",
+          "sl": 108
+        },
+        {
+          "nhom": "300–500k",
+          "sl": 222
+        },
+        {
+          "nhom": "500k–1M",
+          "sl": 591
+        },
+        {
+          "nhom": ">1M",
+          "sl": 182
+        }
+      ],
+      "nhan": "136 Pasteur"
+    }
+  },
+  "nhan_xet": {
+    "ca2": [
+      {
+        "bieu_tuong": "↓",
+        "tieu_de": "Doanh thu giảm 4.4% so tháng trước",
+        "noi_dung": "Hoá đơn giảm 3.0%, TB hoá đơn giảm 1.5% (757k → 746k). T11 ít hơn T10 một ngày: tính theo trung bình ngày, doanh thu chỉ giảm 1.2%."
+      },
+      {
+        "bieu_tuong": "▲",
+        "tieu_de": "T7 dẫn đầu theo trung bình ngày: 70 tr/ngày",
+        "noi_dung": "TB 92.8 hoá đơn mỗi Thứ 7. Chủ nhật có tổng cao nhất (322 tr) chủ yếu vì T11 có 5 Chủ nhật; trung bình đạt 64 tr/ngày."
+      },
+      {
+        "bieu_tuong": "★",
+        "tieu_de": "T5 có TB hoá đơn cao nhất: 790k",
+        "noi_dung": "309 hoá đơn. Tệp khách ngày này chi tiêu mạnh nhất trong tuần."
+      },
+      {
+        "bieu_tuong": "◆",
+        "tieu_de": "Giờ vàng 19–21h chiếm 46% doanh thu",
+        "noi_dung": "Đỉnh tại 20h: 414 hoá đơn, 318 tr."
+      },
+      {
+        "bieu_tuong": "◉",
+        "tieu_de": "Trưa ngày thường: TB hoá đơn cao nhất 925k",
+        "noi_dung": "546 hoá đơn, 505 tr tổng."
+      },
+      {
+        "bieu_tuong": "◈",
+        "tieu_de": "UOB: 0 hoá đơn trong tháng",
+        "noi_dung": "Kênh UOB không ghi nhận hoá đơn nào 4 tháng liên tiếp (T8–T11)."
+      },
+      {
+        "bieu_tuong": "■",
+        "tieu_de": "68% hoá đơn vượt 500k đồng",
+        "noi_dung": "1591/2346 hoá đơn — phân khúc chi tiêu cao chiếm ưu thế."
+      },
+      {
+        "bieu_tuong": "↓",
+        "tieu_de": "Giao hàng: Grab 181 hoá đơn, Shopee 79 hoá đơn",
+        "noi_dung": "TB Grab 329k, Shopee 387k — lần lượt thấp hơn 59% và 51% so với tại quán."
+      }
+    ],
+    "mk": [
+      {
+        "bieu_tuong": "↓",
+        "tieu_de": "Doanh thu giảm 5.3% so tháng trước",
+        "noi_dung": "Hoá đơn giảm 6.2%, TB hoá đơn tăng 0.9% (777k → 784k). T11 ít hơn T10 một ngày: tính theo trung bình ngày, doanh thu chỉ giảm 2.1%."
+      },
+      {
+        "bieu_tuong": "▲",
+        "tieu_de": "T5 và T7 dẫn đầu theo trung bình ngày: ~35 tr/ngày",
+        "noi_dung": "Chủ nhật có tổng cao nhất (148 tr) vì T11 có 5 Chủ nhật; trung bình chỉ đạt 30 tr/ngày."
+      },
+      {
+        "bieu_tuong": "★",
+        "tieu_de": "T5 có TB hoá đơn cao nhất: 852k",
+        "noi_dung": "164 hoá đơn. Tệp khách ngày này chi tiêu mạnh nhất trong tuần."
+      },
+      {
+        "bieu_tuong": "◆",
+        "tieu_de": "Giờ vàng 19–21h chiếm 42% doanh thu",
+        "noi_dung": "Đỉnh tại 12h: 170 hoá đơn, 182 tr."
+      },
+      {
+        "bieu_tuong": "◉",
+        "tieu_de": "Trưa ngày thường: TB hoá đơn cao nhất 999k",
+        "noi_dung": "337 hoá đơn, 337 tr tổng."
+      },
+      {
+        "bieu_tuong": "◈",
+        "tieu_de": "UOB: 0 hoá đơn trong tháng",
+        "noi_dung": "Kênh UOB không ghi nhận hoá đơn nào 4 tháng liên tiếp (T8–T11)."
+      },
+      {
+        "bieu_tuong": "■",
+        "tieu_de": "70% hoá đơn vượt 500k đồng",
+        "noi_dung": "818/1172 hoá đơn — phân khúc chi tiêu cao chiếm ưu thế."
+      },
+      {
+        "bieu_tuong": "↓",
+        "tieu_de": "Giao hàng: Grab 106 hoá đơn, Shopee 61 hoá đơn",
+        "noi_dung": "TB Grab 321k, Shopee 410k — lần lượt thấp hơn 62% và 52% so với tại quán."
+      }
+    ],
+    "pa": [
+      {
+        "bieu_tuong": "↓",
+        "tieu_de": "Doanh thu giảm 3.4% so tháng trước",
+        "noi_dung": "Hoá đơn tăng 0.4%, TB hoá đơn giảm 3.8% (735k → 707k). T11 ít hơn T10 một ngày: tính theo trung bình ngày, doanh thu chỉ giảm 0.2%."
+      },
+      {
+        "bieu_tuong": "▲",
+        "tieu_de": "T7 và CN dẫn đầu theo trung bình ngày: ~35 tr/ngày",
+        "noi_dung": "Thứ 7 TB 35.3 tr, Chủ nhật TB 34.8 tr. Tổng Chủ nhật (174 tr) cao hơn vì T11 có 5 Chủ nhật."
+      },
+      {
+        "bieu_tuong": "★",
+        "tieu_de": "T3 có TB hoá đơn cao nhất: 728k",
+        "noi_dung": "157 hoá đơn. Tệp khách ngày này chi tiêu mạnh nhất trong tuần."
+      },
+      {
+        "bieu_tuong": "◆",
+        "tieu_de": "Giờ vàng 19–21h chiếm 49% doanh thu",
+        "noi_dung": "Đỉnh tại 20h: 209 hoá đơn, 163 tr."
+      },
+      {
+        "bieu_tuong": "◉",
+        "tieu_de": "Trưa ngày thường: TB hoá đơn cao nhất 807k",
+        "noi_dung": "209 hoá đơn, 169 tr tổng."
+      },
+      {
+        "bieu_tuong": "◈",
+        "tieu_de": "UOB: 0 hoá đơn trong tháng",
+        "noi_dung": "Kênh UOB không ghi nhận hoá đơn nào 4 tháng liên tiếp (T8–T11)."
+      },
+      {
+        "bieu_tuong": "■",
+        "tieu_de": "66% hoá đơn vượt 500k đồng",
+        "noi_dung": "773/1174 hoá đơn — phân khúc chi tiêu cao chiếm ưu thế."
+      },
+      {
+        "bieu_tuong": "↓",
+        "tieu_de": "Giao hàng: Grab 75 hoá đơn, Shopee 18 hoá đơn",
+        "noi_dung": "TB Grab 339k, Shopee 310k — lần lượt thấp hơn 54% và 58% so với tại quán."
+      }
+    ]
+  },
+  "goi_y_tang_truong": {
+    "ca2": {
+      "lam-ngay": [
+        {
+          "t": "Thứ 4 giảm mạnh nhất tuần",
+          "n": "Tính theo trung bình ngày, doanh thu Thứ 4 giảm 14.0% so T10 (59.3tr→51.0tr), hoá đơn giảm từ 73.2 xuống 64.8/ngày. Đây là mức giảm sâu nhất trong tuần, nên ưu tiên ưu đãi hoặc combo cho Thứ 4.",
+          "s": "-14.0% DT/ngày Thứ 4"
+        }
+      ],
+      "dat-cuoc": [
+        {
+          "t": "Củng cố Thứ 7, ngày mạnh nhất tuần",
+          "n": "Thứ 7 đạt trung bình 70.0tr/ngày, tăng 6.2% so T10 (65.9tr), cao nhất tuần. Tổng Chủ nhật tăng 21% chỉ vì T11 có 5 Chủ nhật; trung bình mỗi Chủ nhật giảm 3% (66.5tr→64.4tr).",
+          "s": "70.0tr/ngày Thứ 7"
+        }
+      ],
+      "chinh-sua": [
+        {
+          "t": "Tỷ trọng hoá đơn trên 1 triệu giảm",
+          "n": "Hoá đơn >1 triệu giảm từ 482 xuống 430 (-10.8%, tính theo ngày -7.8%), tỷ trọng từ 19.9% còn 18.3%, trong khi TB hoá đơn toàn thương hiệu giảm từ 757k xuống 746k. Cần xem lại chương trình cho khách VIP và đoàn lớn.",
+          "s": "-10.8% hoá đơn >1tr"
+        }
+      ],
+      "theo-doi": [
+        {
+          "t": "Kênh UOB 0 hoá đơn tháng thứ 4 liên tiếp",
+          "n": "UOB không ghi nhận hoá đơn nào từ T8 đến T11, sau khi giảm dần từ 41 hoá đơn ở T3 xuống 14 ở T7. Cần quyết định dừng hẳn hay tái kích hoạt hợp tác.",
+          "s": "0 hoá đơn · 4 tháng"
+        }
+      ]
+    },
+    "mk": {
+      "lam-ngay": [
+        {
+          "t": "Thứ 3 và Thứ 6 giảm sâu nhất tại Minh Khai",
+          "n": "Tính theo trung bình ngày so T10, Thứ 3 giảm 9.7% (32.3tr→29.1tr) và Thứ 6 giảm 8.8% (36.9tr→33.6tr). Nên rà soát ưu đãi và lịch đặt bàn của hai ngày này.",
+          "s": "-9.7% DT/ngày Thứ 3"
+        }
+      ],
+      "dat-cuoc": [
+        {
+          "t": "Đà tăng Thứ 7 tại Minh Khai",
+          "n": "Doanh thu trung bình Thứ 7 tăng 19.6% (29.0tr→34.7tr), chủ yếu nhờ TB hoá đơn tăng 11.0% (741k→822k). Nên tìm nguyên nhân để duy trì và nhân rộng.",
+          "s": "+19.6% DT/ngày Thứ 7"
+        }
+      ],
+      "chinh-sua": [
+        {
+          "t": "Grab tại Minh Khai quay đầu giảm",
+          "n": "Sau khi tăng 21.9% ở T10, doanh thu Grab MK giảm 13.6% (39.4tr→34.0tr), hoá đơn giảm 11.7% (120→106). Cần xem lại ngân sách quảng cáo và vị trí hiển thị trên Grab tại MK.",
+          "s": "-13.6% doanh thu Grab (MK)"
+        }
+      ],
+      "theo-doi": [
+        {
+          "t": "Đà tăng Shopee tại Minh Khai đang chậm lại",
+          "n": "Hoá đơn Shopee MK vẫn tăng +8.9% (56→61) nhưng chậm hẳn so với mức +43.6% của T10 — cần theo dõi thêm 1 tháng để biết đây là điều chỉnh tạm thời hay xu hướng chững lại thật sự.",
+          "s": "+8.9% hoá đơn Shopee (MK), chậm lại so T10"
+        }
+      ]
+    },
+    "pa": {
+      "lam-ngay": [
+        {
+          "t": "Thứ 4 giảm mạnh nhất tại Pasteur",
+          "n": "Tính theo trung bình ngày, doanh thu Thứ 4 giảm 30.6% (29.4tr→20.4tr), hoá đơn giảm 19.0% và TB hoá đơn giảm 14.3% (829k→711k). Cần kiểm tra ngay ưu đãi, nhân sự và vận hành ngày Thứ 4.",
+          "s": "-30.6% DT/ngày Thứ 4 (PA)"
+        }
+      ],
+      "dat-cuoc": [
+        {
+          "t": "Thứ 2 tại Pasteur phục hồi",
+          "n": "Doanh thu trung bình Thứ 2 tăng 27.9% (15.4tr→19.7tr), hoá đơn tăng từ 22.0 lên 29.8/ngày. Mức tăng 60% trên tổng có phần do T11 có 5 Thứ 2; đây vẫn là ngày thấp nhất tuần nên còn dư địa.",
+          "s": "+27.9% DT/ngày Thứ 2 (PA)"
+        }
+      ],
+      "chinh-sua": [
+        {
+          "t": "Shopee tại Pasteur giảm tháng thứ 2 liên tiếp",
+          "n": "Hoá đơn Shopee PA giảm tiếp -33.3% (27→18), doanh thu giảm -24.9% (7.4tr→5.6tr) — đây là kênh yếu nhất của PA và đang suy giảm liên tục 2 tháng. Cần làm mới ưu đãi/vị trí hiển thị trên Shopee tại PA.",
+          "s": "-33.3% hoá đơn Shopee (PA)"
+        }
+      ],
+      "theo-doi": [
+        {
+          "t": "UOB tại Pasteur 0 hoá đơn tháng thứ 4",
+          "n": "UOB tại PA không ghi nhận hoá đơn nào từ T8 đến T11, cùng xu hướng toàn thương hiệu.",
+          "s": "0 hoá đơn · 4 tháng"
+        }
+      ]
+    }
+  }
+}
