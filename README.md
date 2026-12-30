@@ -1,4 +1,4 @@
-# Somtam ZAAP — Sales Dashboard (streport.somtamzaap.vn)
+# Somtam ZAAP — Sales Dashboard (report.somtamzaap.vn)
 
 Hosted, persistent version of the monthly Somtam ZAAP sales dashboard. BOD bookmarks one URL;
 each month a new data file gets added and the site picks it up via a month dropdown. The store
@@ -12,7 +12,7 @@ additive to it.
 
 ```
 index.html          ← fixed dashboard shell — layout/tabs/charts never change month to month
-CNAME                ← "streport.somtamzaap.vn", required for GitHub Pages custom domain
+CNAME                ← "report.somtamzaap.vn", required for GitHub Pages custom domain
 data/
   manifest.json      ← lists every month in chronological order + which one loads by default
   2026-03.json …     ← one file per month, in the schema below
@@ -75,7 +75,7 @@ that step**:
 
    GitHub Pages redeploys automatically within a minute or two of the push.
 
-5. **Verify:** open `https://streport.somtamzaap.vn`, pick the new month from the dropdown, and
+5. **Verify:** open `https://report.somtamzaap.vn`, pick the new month from the dropdown, and
    click through all 3 store filters and all 7 tabs — especially "Gợi ý tăng trưởng," since it's the
    newest tab and easiest one to end up empty if a step was skipped.
 
